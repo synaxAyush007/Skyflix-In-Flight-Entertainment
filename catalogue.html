@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SkyFlix | Entertainment</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body data-page="catalogue">
+  <header class="topbar">
+    <a class="brand" href="home.html" aria-label="SkyFlix home">
+      <span class="brand-mark">SF</span>
+      <span>SkyFlix</span>
+    </a>
+    <nav class="nav-links" aria-label="Primary navigation">
+      <a href="home.html">Home</a>
+      <a class="active" href="catalogue.html">Entertainment</a>
+      <a href="login.html">Login</a>
+      <a href="signup.html">Sign up</a>
+    </nav>
+    <button class="icon-button theme-button" id="themeToggle" type="button" aria-label="Toggle dark mode" title="Toggle dark mode">
+      <span id="themeIcon" class="theme-icon"></span>
+    </button>
+  </header>
+
+  <main>
+    <section class="section compact-section">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">Entertainment</p>
+          <h1 class="page-title">Choose what you want to enjoy</h1>
+        </div>
+        <label class="search-box">
+          <span>Search</span>
+          <input id="searchInput" type="search" placeholder="Movie, music, game..." />
+        </label>
+      </div>
+
+      <div class="filters" aria-label="Catalogue filters">
+        <button class="chip active" type="button" data-filter="all">All</button>
+        <button class="chip" type="button" data-filter="movie">Movies</button>
+        <button class="chip" type="button" data-filter="show">Shows</button>
+        <button class="chip" type="button" data-filter="music">Music</button>
+        <button class="chip" type="button" data-filter="game">Games</button>
+      </div>
+
+      <div class="catalogue-grid" id="catalogueGrid"></div>
+    </section>
+
+    <section class="player-section" id="player">
+      <div class="player-copy">
+        <p class="eyebrow">Now playing</p>
+        <h2 id="playerTitle">Select an item</h2>
+        <p id="playerDescription">Click Play on any movie, music, or game card to open it here.</p>
+      </div>
+
+      <div class="media-stage" id="mediaStage">
+        <p class="empty-state">Your player will appear here.</p>
+      </div>
+    </section>
+
+    <section class="watchlist-section">
+      <div>
+        <p class="eyebrow">Saved</p>
+        <h2>Your watchlist</h2>
+      </div>
+      <div class="watchlist" id="watchlist">No saved items yet.</div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>SkyFlix In-Flight Entertainment Catalogue</p>
+    <p>Built with HTML, CSS, and JavaScript</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

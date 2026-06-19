@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SkyFlix | Home</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body data-page="home">
+  <header class="topbar">
+    <a class="brand" href="home.html" aria-label="SkyFlix home">
+      <span class="brand-mark">SF</span>
+      <span>SkyFlix</span>
+    </a>
+    <nav class="nav-links" aria-label="Primary navigation">
+      <a class="active" href="home.html">Home</a>
+      <a href="catalogue.html">Entertainment</a>
+      <a href="login.html">Login</a>
+      <a href="signup.html">Sign up</a>
+    </nav>
+    <button class="icon-button theme-button" id="themeToggle" type="button" aria-label="Toggle dark mode" title="Toggle dark mode">
+      <span id="themeIcon" class="theme-icon"></span>
+    </button>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">In-flight entertainment catalogue</p>
+        <h1>Your flight, your screen, your entertainment.</h1>
+        <p class="hero-text">
+          Watch trailers, play music, save favorites, and enjoy quick cabin games from one simple passenger website.
+        </p>
+        <div class="hero-actions">
+          <a class="button" href="catalogue.html">Start watching</a>
+          <a class="button ghost" href="signup.html">Create profile</a>
+        </div>
+      </div>
+
+      <div class="hero-panel">
+        <div class="screen-header"><span></span><span></span><span></span></div>
+        <div class="featured-card">
+          <span class="badge">Featured now</span>
+          <h2>Inception</h2>
+          <p>Official trailer ready for your seatback screen</p>
+          <a class="button light-button" href="catalogue.html#player">Play preview</a>
+        </div>
+        <div class="mini-grid">
+          <div>Movies<br><strong>8</strong></div>
+          <div>Music<br><strong>72</strong></div>
+          <div>Games<br><strong>36</strong></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="feature-band">
+      <div>
+        <p class="eyebrow">Best features</p>
+        <h2>Designed like a real airline entertainment system</h2>
+      </div>
+      <div class="feature-grid">
+        <article>
+          <span class="feature-icon">TV</span>
+          <h3>Video player</h3>
+          <p>Open movies and shows in a built-in player with title, category, and language details.</p>
+        </article>
+        <article>
+          <span class="feature-icon">AU</span>
+          <h3>Music player</h3>
+          <p>Play relaxing playlists and cabin audio using the browser's native audio controls.</p>
+        </article>
+        <article>
+          <span class="feature-icon">GM</span>
+          <h3>Mini games</h3>
+          <p>Try simple games made with JavaScript, including a tap-score game and a quiz.</p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>SkyFlix In-Flight Entertainment Catalogue</p>
+    <p>Movies | Series | Music | Games | Watchlist</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

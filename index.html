@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SkyFlix | Login or Sign Up</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body data-page="welcome">
+  <header class="topbar">
+    <a class="brand" href="index.html" aria-label="SkyFlix login">
+      <span class="brand-mark">SF</span>
+      <span>SkyFlix</span>
+    </a>
+    <nav class="nav-links" aria-label="Primary navigation">
+      <a class="active" href="index.html">Login</a>
+      <a href="signup.html">Sign up</a>
+    </nav>
+    <button class="icon-button theme-button" id="themeToggle" type="button" aria-label="Toggle dark mode" title="Toggle dark mode">
+      <span id="themeIcon" class="theme-icon"></span>
+    </button>
+  </header>
+
+  <main class="auth-page">
+    <section class="auth-layout">
+      <div class="auth-copy">
+        <p class="eyebrow">Start here</p>
+        <h1 class="page-title">Login or sign up before entering SkyFlix.</h1>
+        <p>After login, the website will directly jump to the homepage with real movie trailers, shows, music, and games.</p>
+        <div class="hero-actions">
+          <a class="button ghost" href="signup.html">Create new account</a>
+        </div>
+      </div>
+
+      <form class="auth-card" id="loginForm">
+        <label>
+          Email address
+          <input type="email" id="loginEmail" placeholder="you@example.com" required />
+        </label>
+        <label>
+          Password
+          <span class="password-wrap">
+            <input type="password" id="loginPassword" placeholder="Enter password" minlength="6" required />
+            <button class="password-toggle" type="button" aria-label="Show password" title="Show password"></button>
+          </span>
+        </label>
+        <button class="button full" type="submit">Login</button>
+        <p class="form-note" id="loginNote">New passenger? <a href="signup.html">Create an account</a>.</p>
+      </form>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
